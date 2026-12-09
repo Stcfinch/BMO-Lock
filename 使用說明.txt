@@ -1,4 +1,4 @@
-BMO-Lock 1.0.0 使用說明
+BMO-Lock 1.0.1 使用說明
 
 【安裝】
 執行 BMO-Lock-Setup.exe。程式會安裝在目前使用者的 LocalAppData\Programs\BMO-Lock，建立開始功能表捷徑，並可選擇桌面捷徑。
